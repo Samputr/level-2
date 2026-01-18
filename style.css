@@ -1,0 +1,140 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.main{
+  height: 100%;
+  width: 100%;
+}
+.menu{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  /* background-color: rgb(237, 9, 9); */
+  padding: 40px 40px;
+  position: fixed;
+  width: 100%;
+}
+.menu h3{
+  background-color: black;
+  color: white;
+  /* border: 1.5 solid black; */
+  border-radius: 50px;
+  padding: 15px 15px;
+  margin-left: 5px;
+}
+.intro{
+  height: 40%;
+  width: 100%;
+  /* background-color: aqua; */
+  padding: 40px;
+}
+.intro>h1{
+  font-size: 140px;
+  line-height: 110px;
+  letter-spacing: -2px;
+}
+.place{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.place h5{
+  padding-right: 50px;
+  font-size: 18px;
+}
+.place h4{
+ margin: 10px 50px;
+ font-size: 20px;
+}
+.img{
+  height: 70%;
+  width: 100%;
+  /* background-color: aquamarine; */
+  background-image: url(https://assets-global.website-files.com/64589fb989b2b33c593db89d/6458a6db645ec6a527000cfa_home-hero-p-2000.webp);
+  background-size: cover;
+  object-fit: cover;
+}
+.about{
+  height: 50%;
+  width: 100%;
+  /* background-color: brown; */
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  padding: 30px 30px;
+}
+.about h2{
+  /* background-color: aqua; */
+  width: 50%;
+  font-size: 80px;
+  line-height: 78px;
+  letter-spacing: 2;
+}
+.about-2{
+  width: 35%;
+  height: 100%;
+  /* background-color: aqua; */
+  border-left: 2px solid black;
+  padding: 10px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.about-2{
+  font-size: 20px;
+}
+.icon i{
+  background-color: black;
+  color: white;
+  padding: 15px;
+  font-size: 25px;
+  border-radius: 30px;
+}
+.work{
+  height: 60%;
+  width: 100%;
+  border-top: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 30px;
+}
+.work-1{
+  height: 100%;
+  width: 30%;
+  /* background: #f70505; */
+  border-right: 2px solid black;
+  padding-right: 60px;
+  display: flex;
+  justify-content: space-between;
+}
+.work-1 h3{
+  font-size: 30px;
+}
+.work-1 i{
+  font-size: 30px;
+}
+.work-2{
+  height: 100%;
+  width: 70%;
+  /* background-color: aqua; */
+  padding: 0px 60px;
+}
+.work2-part{
+  /* background-color: red */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.work2-part:nth-child(1){
+  /* background-color: blue; */
+  border-bottom: 2px solid black;
+
+}
+
